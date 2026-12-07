@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#241c35">
+  <title>Seven Letters for Resti ♡</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+    :root{--ink:#fff8f3;--muted:#d9cbd9;--pink:#f2b9cb;--gold:#f5dca5;--night:#211a32;--night2:#382641}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;color:var(--ink);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 15% 15%,#69465f 0,transparent 38%),radial-gradient(ellipse at 85% 75%,#493451 0,transparent 40%),linear-gradient(135deg,#1c192d,#34243b 55%,#211b32);overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(1px 1px at 10% 20%,white 98%,transparent),radial-gradient(2px 2px at 70% 15%,#ffe6bd 98%,transparent),radial-gradient(1px 1px at 45% 65%,white 98%,transparent),radial-gradient(1px 1px at 90% 48%,white 98%,transparent),radial-gradient(2px 2px at 25% 85%,#f7c7d8 98%,transparent);background-size:230px 190px}
+    .wrap{width:min(1050px,92vw);margin:auto;position:relative;z-index:1}
+    header{text-align:center;padding:58px 0 18px}
+    .eyebrow{letter-spacing:.25em;text-transform:uppercase;font-size:.7rem;color:var(--gold)}
+    h1{font:600 clamp(2.7rem,7vw,5.3rem)/1.05 'Playfair Display',serif;margin:16px 0 12px}
+    h1 span{color:var(--pink);font-style:italic}
+    .intro{max-width:570px;margin:0 auto;color:var(--muted);line-height:1.8;font-size:.97rem}
+    .birthday{margin:24px auto 0;color:#f7dfc0;font-size:.82rem;letter-spacing:.08em}
+    .progress{display:flex;align-items:center;justify-content:center;gap:12px;margin:28px auto 0;color:#e8dce5;font-size:.82rem}
+    .track{width:130px;height:5px;border-radius:9px;background:#ffffff24;overflow:hidden}
+    .fill{height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--gold));transition:width .4s}
+    .sky{position:relative;min-height:480px;margin:4px auto 0;max-width:920px}
+    .hint{text-align:center;color:#d8c6d5;font-size:.8rem;letter-spacing:.04em;margin:0 0 12px}
+    .letter{position:absolute;width:clamp(112px,16vw,154px);height:108px;border:1px solid #ffffff45;border-radius:12px;background:linear-gradient(145deg,#fff0e9,#e8bdca);box-shadow:0 15px 35px #0c091b66;color:#684b5a;cursor:pointer;display:grid;place-items:center;transition:filter .25s,box-shadow .25s;animation:drift var(--speed,7s) ease-in-out infinite alternate;transform:rotate(var(--tilt,0deg));}
+    .letter:before{content:"";position:absolute;inset:0;border-radius:11px;background:linear-gradient(145deg,transparent 49%,#d9a7b9 50%,transparent 51%),linear-gradient(35deg,transparent 49%,#f7d9d9 50%,transparent 51%);opacity:.8}
+    .letter:hover{filter:brightness(1.1);box-shadow:0 20px 45px #0b071a99;z-index:5}
+    .letter .num{position:relative;font:600 1.35rem 'Playfair Display',serif}
+    .letter .small{position:relative;font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;margin-top:3px}
+    .letter.opened{background:linear-gradient(145deg,#e8d8bd,#c5b2a7);color:#62534d;filter:saturate(.65)}
+    .letter.opened:after{content:"✓";position:absolute;right:9px;top:7px;width:21px;height:21px;border-radius:50%;background:#8eaa8a;color:white;font-weight:700;font-size:.8rem;display:grid;place-items:center}
+    .letter:nth-child(1){left:8%;top:7%;--tilt:-8deg;--speed:6.5s}
+    .letter:nth-child(2){left:40%;top:1%;--tilt:5deg;--speed:8s}
+    .letter:nth-child(3){right:7%;top:13%;--tilt:9deg;--speed:7s}
+    .letter:nth-child(4){left:18%;top:43%;--tilt:7deg;--speed:9s}
+    .letter:nth-child(5){left:59%;top:42%;--tilt:-7deg;--speed:7.5s}
+    .letter:nth-child(6){left:4%;top:75%;--tilt:5deg;--speed:8.5s}
+    .letter:nth-child(7){right:10%;top:75%;--tilt:-5deg;--speed:6.8s}
+    @keyframes drift{from{translate:0 -7px}to{translate:0 12px}}
+    footer{text-align:center;padding:4px 0 38px;color:#cbb9ca;font-size:.78rem}
+    .heart{color:var(--pink)}
+    .modal{position:fixed;inset:0;background:#100d1bd9;backdrop-filter:blur(9px);z-index:10;display:none;align-items:center;justify-content:center;padding:20px}
+    .modal.show{display:flex;animation:fade .25s ease}
+    @keyframes fade{from{opacity:0}to{opacity:1}}
+    .paper{position:relative;width:min(570px,100%);max-height:88vh;overflow:auto;background:linear-gradient(145deg,#fffaf2,#f6e7e2);color:#55404a;border-radius:18px;padding:clamp(26px,6vw,48px);box-shadow:0 25px 90px #0008}
+    .paper:before{content:"";position:absolute;inset:12px;border:1px solid #d8b9b2;border-radius:11px;pointer-events:none}
+    .paper-top{text-align:center;color:#a77983;letter-spacing:.2em;text-transform:uppercase;font-size:.66rem}
+    .paper h2{font:600 clamp(1.8rem,5vw,2.5rem) 'Playfair Display',serif;text-align:center;margin:13px 0 24px;color:#684c5b}
+    .paper .message{white-space:pre-line;line-height:1.9;font-size:.96rem;position:relative}
+    .sign{font:italic 1.2rem 'Playfair Display',serif;text-align:right;margin-top:27px;color:#946a79}
+    .close{position:absolute;right:24px;top:20px;border:0;background:#ead6d4;color:#72515e;border-radius:50%;width:34px;height:34px;font-size:1.15rem;cursor:pointer}
+    .actions{display:flex;justify-content:center;gap:10px;margin-top:26px;position:relative}
+    .btn{border:0;border-radius:30px;padding:11px 19px;font:600 .82rem 'DM Sans';cursor:pointer}
+    .btn.primary{background:#805d70;color:white}.btn.ghost{background:#ead9d5;color:#6c4f5b}
+    .final-note{text-align:center;padding:30px 0 8px;color:#f0d8dc;font:italic 1.05rem 'Playfair Display',serif}
+    @media(max-width:600px){header{padding-top:42px}.sky{min-height:610px}.letter{width:112px;height:90px}.letter:nth-child(1){left:3%;top:5%}.letter:nth-child(2){left:39%;top:0}.letter:nth-child(3){right:2%;top:20%}.letter:nth-child(4){left:4%;top:37%}.letter:nth-child(5){right:4%;left:auto;top:49%}.letter:nth-child(6){left:10%;top:73%}.letter:nth-child(7){right:8%;top:83%}.paper{padding:35px 25px}.hint{padding:0 15px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="eyebrow">A little something, made with love</div>
+      <h1>Seven Letters<br><span>for Resti</span></h1>
+      <p class="intro">Ada tujuh surat kecil di sini. Pilih satu, buka perlahan, dan baca saat kamu siap. Setiap surat menyimpan satu hal yang ingin aku sampaikan untuk kamu.</p>
+      <div class="birthday">08 · 12 · 2026 &nbsp; ✦ &nbsp; YOUR 21ST CHAPTER</div>
+      <div class="progress"><span id="progressText">0 dari 7 surat telah dibuka</span><span class="track"><span class="fill" id="progressFill"></span></span></div>
+    </header>
+
+    <section class="sky" aria-label="Tujuh surat untuk dibuka">
+      <p class="hint">✧ Sentuh surat yang ingin kamu baca ✧</p>
+      <button class="letter" data-letter="0" aria-label="Buka surat 1"><span><span class="num">01</span><br><span class="small">open me</span></span></button>
+      <button class="letter" data-letter="1" aria-label="Buka surat 2"><span><span class="num">02</span><br><span class="small">open me</span></span></button>
+      <button class="letter" data-letter="2" aria-label="Buka surat 3"><span><span class="num">03</span><br><span class="small">open me</span></span></button>
+      <button class="letter" data-letter="3" aria-label="Buka surat 4"><span><span class="num">04</span><br><span class="small">open me</span></span></button>
+      <button class="letter" data-letter="4" aria-label="Buka surat 5"><span><span class="num">05</span><br><span class="small">open me</span></span></button>
+      <button class="letter" data-letter="5" aria-label="Buka surat 6"><span><span class="num">06</span><br><span class="small">open me</span></span></button>
+      <button class="letter" data-letter="6" aria-label="Buka surat 7"><span><span class="num">07</span><br><span class="small">open me</span></span></button>
+    </section>
+    <div class="final-note">“I hope you always feel loved, especially on the days you forget you are.”</div>
+    <footer>Made for Resti, with a whole lot of love <span class="heart">♡</span></footer>
+  </main>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+    <article class="paper">
+      <button class="close" id="closeBtn" aria-label="Tutup surat">×</button>
+      <div class="paper-top" id="letterNumber">A LETTER FOR YOU · 01</div>
+      <h2 id="letterTitle"></h2>
+      <div class="message" id="letterMessage"></div>
+      <div class="sign">with love, always.</div>
+      <div class="actions">
+        <button class="btn ghost" id="backBtn">Kembali ke surat</button>
+        <button class="btn primary" id="nextBtn">Surat berikutnya →</button>
+      </div>
+    </article>
+  </div>
+
+  <script>
+    const letters = [
+      {title:"You Are Special", message:`Resti,\n\nAku mau mulai dari hal yang paling sederhana: kamu itu spesial buat aku. Mungkin aku nggak selalu pandai menunjukkan atau mengatakannya, tapi kehadiran kamu punya arti yang besar dalam hidup aku.\n\nAku bersyukur bisa mengenal kamu, bisa punya cerita sama kamu, dan bisa menjalani hari-hari dengan kamu. Di antara banyak hal yang terjadi, aku tetap melihat kamu sebagai seseorang yang berharga. Jangan pernah merasa kamu nggak penting, ya. Buat aku, kamu berarti.`},
+      {title:"Thank You for Staying", message:`Terima kasih karena sudah menjadi bagian dari perjalanan aku sampai hari ini.\n\nAku tahu perjalanan kita nggak selalu mudah. Ada hal-hal yang mungkin melelahkan, ada perbedaan, ada saat kita belum bisa saling mengerti. Tapi di tengah semuanya, aku tetap bersyukur karena kita masih berusaha berjalan bersama.\n\nAku nggak menganggap semua ini sebagai hal yang biasa. Aku menghargai setiap waktu, cerita, tawa, dan proses yang kita lewati. Terima kasih sudah hadir di hidup aku, Resti.`},
+      {title:"Growing Together", message:`Ada banyak hal yang aku pelajari sejak mengenal kamu. Bahkan, lewat kamu aku jadi semakin mengenal sifat asli diri aku sendiri—hal-hal yang perlu aku perbaiki, cara aku berpikir, dan bagaimana aku seharusnya bertumbuh.\n\nAku sadar kalau sayang saja nggak cukup kalau kita nggak mau belajar. Karena itu, aku mau semakin giat bertumbuh. Bukan cuma untuk diri aku sendiri, tapi juga supaya kita bisa bertumbuh bersama menjadi pribadi yang lebih baik.\n\nSemoga kita terus belajar memahami, bukan berhenti hanya karena keadaan terasa sulit.`},
+      {title:"I Believe in You", message:`Aku mau terus mendukung kamu, Resti. Aku mau jadi seseorang yang ikut senang melihat kamu mengejar hal-hal yang kamu impikan.\n\nMungkin kadang aku masih susah mengerti apa yang sebenarnya kamu mau. Mungkin aku belum selalu tahu cara terbaik untuk membantu. Tapi aku mau terus belajar memahami kamu, percaya sama kamu, dan menyayangi kamu dalam prosesnya.\n\nKamu punya mimpi dan perjalananmu sendiri. Aku ingin berusaha hadir, membantu sebisaku, dan melihat satu per satu impian itu semakin dekat. Aku percaya kamu punya kemampuan untuk sampai ke sana.`},
+      {title:"Just Be Yourself", message:`Kalau sama aku, kamu nggak perlu merasa harus selalu terlihat bagus di depan orang. Kamu nggak perlu memaksakan diri untuk selalu kuat, selalu tahu jawaban, atau selalu menjadi versi yang sempurna.\n\nJangan merasa bodoh, jangan merasa nggak penting, dan jangan kehilangan percaya diri hanya karena membandingkan diri dengan orang lain. Aku ingin kamu bisa santai, bisa cerita, bisa menjadi diri kamu sendiri.\n\nAku mau mengenal Resti yang apa adanya. Bukan hanya sisi yang rapi dan menyenangkan, tapi juga sisi yang sedang lelah, bingung, atau belum baik-baik saja. Kamu tetap berharga.`},
+      {title:"My Place to Come Home", message:`Aku nggak bisa menjanjikan banyak hal dengan kata-kata. Aku juga tahu aku masih punya banyak kekurangan dan sisi buruk yang perlu aku benahi.\n\nTapi ada satu hal yang ingin kamu tahu: aku sudah menganggap kamu sebagai tempat pulang aku. Karena itu, aku nggak mau harus berpura-pura menjadi orang lain di depan kamu. Aku ingin bisa menunjukkan sisi terbaik dan sisi burukku, sambil tetap belajar menjadi lebih baik.\n\nAku mau terus percaya sama kamu, sayang sama kamu, dan membangun rasa aman itu bersama-sama. Semoga kita bisa menjadi tempat pulang yang baik satu sama lain.`},
+      {title:"To Your Next Chapter", message:`Selamat ulang tahun yang ke-21, Restiii! ♡\n\nSelamat memasuki bab baru dalam hidup kamu. Aku berharap tahun ini membawa banyak keberanian, sukacita, kesempatan baik, dan jawaban atas doa-doa yang selama ini kamu simpan.\n\nAku nggak sabar melihat perjalanan kamu bersama Papi J. Imanuel. Aku berharap kamu terus bertumbuh, semakin mengenal dirimu, dan semakin berani melangkah ke arah impianmu.\n\nTerima kasih sudah menjadi Resti yang aku kenal. Terima kasih sudah membantu aku bertumbuh. Aku akan terus berusaha mendukung kamu dan berjalan bersama kamu, satu langkah demi satu langkah.\n\nHappy 21st birthday, Resti. You are loved, more than you know.\n\n— seseorang yang bersyukur bisa berjalan bersamamu`}
+    ];
+
+    const modal = document.getElementById('modal');
+    const title = document.getElementById('letterTitle');
+    const message = document.getElementById('letterMessage');
+    const number = document.getElementById('letterNumber');
+    const fill = document.getElementById('progressFill');
+    const progressText = document.getElementById('progressText');
+    const buttons = [...document.querySelectorAll('.letter')];
+    let current = 0;
+    let opened = JSON.parse(localStorage.getItem('resti-opened-letters') || '[]');
+
+    function updateProgress(){
+      buttons.forEach((button,i)=>{
+        const done = opened.includes(i);
+        button.classList.toggle('opened',done);
+        button.querySelector('.small').textContent = done ? 'opened ✓' : 'open me';
+      });
+      progressText.textContent = `${opened.length} dari 7 surat telah dibuka`;
+      fill.style.width = `${opened.length/7*100}%`;
+    }
+    function openLetter(i){
+      current=i;
+      if(!opened.includes(i)){opened.push(i);localStorage.setItem('resti-opened-letters',JSON.stringify(opened));}
+      updateProgress();
+      number.textContent=`A LETTER FOR YOU · 0${i+1}`;
+      title.textContent=letters[i].title;
+      message.textContent=letters[i].message;
+      document.getElementById('nextBtn').style.display=i===6?'none':'inline-block';
+      modal.classList.add('show');
+      document.getElementById('closeBtn').focus();
+    }
+    function closeLetter(){modal.classList.remove('show');}
+    buttons.forEach((button)=>button.addEventListener('click',()=>openLetter(Number(button.dataset.letter))));
+    document.getElementById('closeBtn').addEventListener('click',closeLetter);
+    document.getElementById('backBtn').addEventListener('click',closeLetter);
+    document.getElementById('nextBtn').addEventListener('click',()=>openLetter(current+1));
+    modal.addEventListener('click',e=>{if(e.target===modal)closeLetter();});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLetter();});
+    updateProgress();
+  </script>
+</body>
+</html>

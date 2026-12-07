@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#241c35">
-  <title>Seven Letters for Resti ♡</title>
+  <title>Letters for Resti ♡</title>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
     :root{--ink:#fff8f3;--muted:#d9cbd9;--pink:#f2b9cb;--gold:#f5dca5;--night:#211a32;--night2:#382641}
@@ -61,15 +61,15 @@
 <body>
   <main class="wrap">
     <header>
-      <div class="eyebrow">A little something, made with love</div>
-      <h1>Seven Letters<br><span>for Resti</span></h1>
-      <p class="intro">Ada tujuh surat kecil di sini. Pilih satu, buka perlahan, dan baca saat kamu siap. Setiap surat menyimpan satu hal yang ingin aku sampaikan untuk kamu.</p>
+      <div class="eyebrow">Happy Birthday</div>
+      <h1>Letters<br><span>for Resteaaa</span></h1>
+      <p class="intro">Ada tujuh surat kecil di sini. Restii pilih satu, setiap surat ada hal yang ingin aku sampaikan untuk restiii.</p>
       <div class="birthday">08 · 12 · 2026 &nbsp; ✦ &nbsp; YOUR 21ST CHAPTER</div>
       <div class="progress"><span id="progressText">0 dari 7 surat telah dibuka</span><span class="track"><span class="fill" id="progressFill"></span></span></div>
     </header>
 
     <section class="sky" aria-label="Tujuh surat untuk dibuka">
-      <p class="hint">✧ Sentuh surat yang ingin kamu baca ✧</p>
+      <p class="hint">✧ Sentuh surat yang ingin restiii baca ✧</p>
       <button class="letter" data-letter="0" aria-label="Buka surat 1"><span><span class="num">01</span><br><span class="small">open me</span></span></button>
       <button class="letter" data-letter="1" aria-label="Buka surat 2"><span><span class="num">02</span><br><span class="small">open me</span></span></button>
       <button class="letter" data-letter="2" aria-label="Buka surat 3"><span><span class="num">03</span><br><span class="small">open me</span></span></button>
@@ -78,8 +78,8 @@
       <button class="letter" data-letter="5" aria-label="Buka surat 6"><span><span class="num">06</span><br><span class="small">open me</span></span></button>
       <button class="letter" data-letter="6" aria-label="Buka surat 7"><span><span class="num">07</span><br><span class="small">open me</span></span></button>
     </section>
-    <div class="final-note">“I hope you always feel loved, especially on the days you forget you are.”</div>
-    <footer>Made for Resti, with a whole lot of love <span class="heart">♡</span></footer>
+    <div class="final-note">“Aku bersyukur kepada-Mu oleh karena kejadianku dahsyat dan ajaib; ajaib apa yang Kaubuat, dan jiwaku benar-benar menyadarinya.”</div>
+    <footer>Mazmur 139:14 <span class="heart">♡</span></footer>
   </main>
 
   <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
@@ -88,9 +88,9 @@
       <div class="paper-top" id="letterNumber">A LETTER FOR YOU · 01</div>
       <h2 id="letterTitle"></h2>
       <div class="message" id="letterMessage"></div>
-      <div class="sign">with love, always.</div>
+      <div class="sign">Imanuel.</div>
       <div class="actions">
-        <button class="btn ghost" id="backBtn">Kembali ke surat</button>
+        <button class="btn ghost" id="backBtn">Kembali ke web</button>
         <button class="btn primary" id="nextBtn">Surat berikutnya →</button>
       </div>
     </article>
@@ -98,13 +98,13 @@
 
   <script>
     const letters = [
-      {title:"You Are Special", message:`Resti,\n\nAku mau mulai dari hal yang paling sederhana: kamu itu spesial buat aku. Mungkin aku nggak selalu pandai menunjukkan atau mengatakannya, tapi kehadiran kamu punya arti yang besar dalam hidup aku.\n\nAku bersyukur bisa mengenal kamu, bisa punya cerita sama kamu, dan bisa menjalani hari-hari dengan kamu. Di antara banyak hal yang terjadi, aku tetap melihat kamu sebagai seseorang yang berharga. Jangan pernah merasa kamu nggak penting, ya. Buat aku, kamu berarti.`},
-      {title:"Thank You for Staying", message:`Terima kasih karena sudah menjadi bagian dari perjalanan aku sampai hari ini.\n\nAku tahu perjalanan kita nggak selalu mudah. Ada hal-hal yang mungkin melelahkan, ada perbedaan, ada saat kita belum bisa saling mengerti. Tapi di tengah semuanya, aku tetap bersyukur karena kita masih berusaha berjalan bersama.\n\nAku nggak menganggap semua ini sebagai hal yang biasa. Aku menghargai setiap waktu, cerita, tawa, dan proses yang kita lewati. Terima kasih sudah hadir di hidup aku, Resti.`},
-      {title:"Growing Together", message:`Ada banyak hal yang aku pelajari sejak mengenal kamu. Bahkan, lewat kamu aku jadi semakin mengenal sifat asli diri aku sendiri—hal-hal yang perlu aku perbaiki, cara aku berpikir, dan bagaimana aku seharusnya bertumbuh.\n\nAku sadar kalau sayang saja nggak cukup kalau kita nggak mau belajar. Karena itu, aku mau semakin giat bertumbuh. Bukan cuma untuk diri aku sendiri, tapi juga supaya kita bisa bertumbuh bersama menjadi pribadi yang lebih baik.\n\nSemoga kita terus belajar memahami, bukan berhenti hanya karena keadaan terasa sulit.`},
-      {title:"I Believe in You", message:`Aku mau terus mendukung kamu, Resti. Aku mau jadi seseorang yang ikut senang melihat kamu mengejar hal-hal yang kamu impikan.\n\nMungkin kadang aku masih susah mengerti apa yang sebenarnya kamu mau. Mungkin aku belum selalu tahu cara terbaik untuk membantu. Tapi aku mau terus belajar memahami kamu, percaya sama kamu, dan menyayangi kamu dalam prosesnya.\n\nKamu punya mimpi dan perjalananmu sendiri. Aku ingin berusaha hadir, membantu sebisaku, dan melihat satu per satu impian itu semakin dekat. Aku percaya kamu punya kemampuan untuk sampai ke sana.`},
-      {title:"Just Be Yourself", message:`Kalau sama aku, kamu nggak perlu merasa harus selalu terlihat bagus di depan orang. Kamu nggak perlu memaksakan diri untuk selalu kuat, selalu tahu jawaban, atau selalu menjadi versi yang sempurna.\n\nJangan merasa bodoh, jangan merasa nggak penting, dan jangan kehilangan percaya diri hanya karena membandingkan diri dengan orang lain. Aku ingin kamu bisa santai, bisa cerita, bisa menjadi diri kamu sendiri.\n\nAku mau mengenal Resti yang apa adanya. Bukan hanya sisi yang rapi dan menyenangkan, tapi juga sisi yang sedang lelah, bingung, atau belum baik-baik saja. Kamu tetap berharga.`},
-      {title:"My Place to Come Home", message:`Aku nggak bisa menjanjikan banyak hal dengan kata-kata. Aku juga tahu aku masih punya banyak kekurangan dan sisi buruk yang perlu aku benahi.\n\nTapi ada satu hal yang ingin kamu tahu: aku sudah menganggap kamu sebagai tempat pulang aku. Karena itu, aku nggak mau harus berpura-pura menjadi orang lain di depan kamu. Aku ingin bisa menunjukkan sisi terbaik dan sisi burukku, sambil tetap belajar menjadi lebih baik.\n\nAku mau terus percaya sama kamu, sayang sama kamu, dan membangun rasa aman itu bersama-sama. Semoga kita bisa menjadi tempat pulang yang baik satu sama lain.`},
-      {title:"To Your Next Chapter", message:`Selamat ulang tahun yang ke-21, Restiii! ♡\n\nSelamat memasuki bab baru dalam hidup kamu. Aku berharap tahun ini membawa banyak keberanian, sukacita, kesempatan baik, dan jawaban atas doa-doa yang selama ini kamu simpan.\n\nAku nggak sabar melihat perjalanan kamu bersama Papi J. Imanuel. Aku berharap kamu terus bertumbuh, semakin mengenal dirimu, dan semakin berani melangkah ke arah impianmu.\n\nTerima kasih sudah menjadi Resti yang aku kenal. Terima kasih sudah membantu aku bertumbuh. Aku akan terus berusaha mendukung kamu dan berjalan bersama kamu, satu langkah demi satu langkah.\n\nHappy 21st birthday, Resti. You are loved, more than you know.\n\n— seseorang yang bersyukur bisa berjalan bersamamu`}
+      {title:"You Are Special", message:`Resti,\n\nAku mau Resti tau kalau Restii itu spesial buat aku. Mungkin aku engga selalu bisa tunjukkin atau ucapin, tapi kehadiran Resti itu spesial dan engga bisa aku tebak.\n\nAku bersyukur bisa mengenal Resti lebih, bisa punya cerita sama Restii, dan bisa jalanin hari-hari dengan Restii. Banyak hal yang terjadi, aku tetap melihat Restii sebagai seseorang yang berharga. Jangan pernah merasa kalau Restii menyusahkan aku, yaa. Buat aku, Restii berarti.\n\nYesaya 43:4`},
+      {title:"Thank You for Staying", message:`Terima kasih karena udah jadi bagian dari perjalanan aku sampai hari ini.\n\nAku tahu perjalanan kita engga selalu mudah. Ada hal-hal yang melelahkan, ada perbedaan, ada saat kita belom bisa saling mengerti. Tapi di tengah itu semua, aku tetap bersyukur karena kita masih berusaha jalan sama-sama.\n\nAku engga anggap semua ini hal yang biasa. Aku menghargai setiap waktu, cerita(ovt aku), tawa, dan proses yang kita lewati. Terima kasih udah mau hadir di hidup aku, Resti.\n\n1 Tesalonika 5:18`},
+      {title:"Growing Together", message:`Ada banyak hal yang aku pelajari sejak sama Restii. Bahkan, lewat Resti aku jadi semakin mengenal sifat asli diri aku sendiri—banyak hal-hal yang perlu aku perbaiki, cara aku berpikir, dan bagaimana aku seharusnya bertumbuh (Resti udah buat aku termotivasi).\n\nAku sadar kalau sayang saja engga cukup kalau kita engga mau belajar (keluar zona nyaman). Karena itu, aku mau semakin bertumbuh. Bukan cuma untuk diri aku sendiri, tapi juga supaya kita bisa bertumbuh bersama menjadi pribadi yang lebih baik.\n\nSemoga kita terus belajar memahami, bukan berhenti hanya karena keadaan terasa sulit.\n\nAmsal 27:17`},
+      {title:"I Believe in You", message:`Aku mau terus dukung Resti. Aku mau jadi seseorang yang ikut senang melihat Resti mengejar hal-hal yang Resti impikan.\n\nMungkin kadang aku masih susah mengerti apa yang sebenarnya REsti mau. Mungkin aku belum selalu tahu cara terbaik untuk membantu Resti. Tapi aku mau terus belajar memahami Resti, percaya sama Resti, dan menyayangi Resti dalam proses Resti.\n\nResti punya mimpi dan perjalanan sendiri. Aku ingin berusaha hadir, membantu sebisaku, dan melihat satu per satu impian itu semakin dekat. Aku percaya Resti punya kemampuan untuk sampai ke sana.\n\nFilipi 1:6`},
+      {title:"Just Be Yourself", message:`Kalau sama aku, Resti engga perlu merasa harus selalu terlihat bagus di depan orang. Resti engga perlu memaksakan diri untuk selalu kuat, selalu tahu jawaban, atau selalu menjadi versi yang sempurna. Aku ingin Resti bisa santai, bisa cerita, bisa menjadi diri sendiri.\n\nAku mau mengenal Resti apa adanya. Bukan hanya sisi yang bagus dan menyenangkan, tapi juga sisi yang sedang lelah, bingung, atau belum baik-baik saja.\n\nMazmur 139:14`},
+      {title:"My Place to Come Home", message:`Aku engga bisa janjiin banyak hal dengan kata-kata. Aku juga tahu samwell masih punya banyak kekurangan dan sisi buruk yang perlu samwell benahi.\n\nTapi ada satu hal yang Resti harus tahu: kalau aku udah menganggap Resti sebagai tempat pulang aku. Karena itu, aku engga mau harus berpura-pura di depan kamu. Aku ingin bisa nunjukkin sisi terbagus dan sisi terjelekku, sambil tetap belajar menjadi lebih baik.\n\nAku mau terus percaya sama Resti, sayang sama Resti, dan membangun rasa aman itu bersama-sama. Semoga kita bisa menjadi tempat pulang yang baik satu sama lain.\n\n1 Korintus 13:7`},
+      {title:"To Your Next Chapter", message:`Selamat ulang tahun yang ke-21, Restiii! ♡\n\nSelamat memasuki bab yang baru. Aku berharap tahun ini membawa banyak keberanian, sukacita, kesempatan baik, dan jawaban atas doa-doa yang selama ini Resti simpan.\n\nAku engga sabar melihat perjalanan Resti bersama Papi J. Aku yakin Resti akan terus bertumbuh, semakin mengenal rencana Papi J untuk Resti, dan semakin berani keluar dari zona nyaman.\n\nTerima kasih sudah menjadi Resti yang aku kenal. Terima kasih udah bantu samwelll bertumbuh. Aku akan terus berusaha mendukung Resti dan berjalan bersama Resti, step by step.\n\nHappy 21st birthday, Resti. You are loved, more than you know.\n\n— Yeremia 29:11`}
     ];
 
     const modal = document.getElementById('modal');
